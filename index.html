@@ -1,0 +1,2251 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+
+<head>
+    <meta charset="UTF-8">
+
+    <meta
+        name="viewport"
+        content="width=device-width, initial-scale=1.0"
+    >
+
+    <meta
+        name="description"
+        content="História completa da Copa do Mundo FIFA, de 1930 a 2026."
+    >
+
+    <title>História da Copa do Mundo</title>
+
+    <style>
+
+        /* =====================================================
+           RESET
+        ===================================================== */
+
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        html {
+            scroll-behavior: smooth;
+        }
+
+        body {
+            font-family:
+                Arial,
+                Helvetica,
+                sans-serif;
+
+            background: #f4f7f5;
+            color: #17202a;
+
+            line-height: 1.6;
+
+            transition:
+                background 0.3s,
+                color 0.3s;
+        }
+
+        img {
+            max-width: 100%;
+        }
+
+        a {
+            color: inherit;
+        }
+
+        button {
+            font-family: inherit;
+        }
+
+
+        /* =====================================================
+           VARIÁVEIS
+        ===================================================== */
+
+        :root {
+
+            --verde: #009c3b;
+            --verde-escuro: #006b2e;
+
+            --amarelo: #ffdf00;
+
+            --azul: #002776;
+            --azul-claro: #174ea6;
+
+            --branco: #ffffff;
+
+            --fundo: #f4f7f5;
+            --texto: #17202a;
+
+            --cinza: #5f6b76;
+
+            --borda: #dce2e6;
+
+            --foco: #ff6600;
+
+            --card: #ffffff;
+
+            --sombra:
+                0 5px 20px rgba(0, 0, 0, 0.10);
+        }
+
+
+        /* =====================================================
+           LINK DE ACESSIBILIDADE
+        ===================================================== */
+
+        .pular-conteudo {
+
+            position: absolute;
+
+            left: -9999px;
+
+            top: 10px;
+
+            background: #000;
+            color: #fff;
+
+            padding: 12px 18px;
+
+            z-index: 9999;
+        }
+
+        .pular-conteudo:focus {
+            left: 10px;
+        }
+
+
+        /* =====================================================
+           FOCO
+        ===================================================== */
+
+        :focus-visible {
+
+            outline:
+                4px solid var(--foco);
+
+            outline-offset: 4px;
+        }
+
+
+        /* =====================================================
+           CABEÇALHO
+        ===================================================== */
+
+        header {
+
+            background:
+                linear-gradient(
+                    135deg,
+                    var(--verde-escuro),
+                    var(--verde),
+                    var(--azul)
+                );
+
+            color: white;
+
+            padding: 70px 20px;
+
+            text-align: center;
+        }
+
+        header h1 {
+
+            font-size:
+                clamp(2.3rem, 7vw, 5rem);
+
+            margin-bottom: 15px;
+        }
+
+        header p {
+
+            max-width: 800px;
+
+            margin: auto;
+
+            font-size: 1.2rem;
+        }
+
+
+        /* =====================================================
+           NAVEGAÇÃO
+        ===================================================== */
+
+        nav {
+
+            position: sticky;
+
+            top: 0;
+
+            z-index: 1000;
+
+            background: var(--azul);
+
+            box-shadow:
+                0 2px 10px
+                rgba(0, 0, 0, 0.2);
+        }
+
+        .menu {
+
+            max-width: 1200px;
+
+            margin: auto;
+
+            display: flex;
+
+            justify-content: center;
+
+            flex-wrap: wrap;
+        }
+
+        .menu a {
+
+            color: white;
+
+            text-decoration: none;
+
+            padding: 15px 18px;
+
+            font-weight: bold;
+        }
+
+        .menu a:hover {
+
+            background:
+                rgba(255,255,255,0.15);
+        }
+
+
+        /* =====================================================
+           BOTÕES
+        ===================================================== */
+
+        .ferramentas {
+
+            background: #001d59;
+
+            padding: 12px;
+
+            display: flex;
+
+            justify-content: center;
+
+            flex-wrap: wrap;
+
+            gap: 8px;
+        }
+
+        .ferramentas button {
+
+            border: 2px solid white;
+
+            background: transparent;
+
+            color: white;
+
+            padding: 8px 12px;
+
+            border-radius: 8px;
+
+            cursor: pointer;
+
+            font-weight: bold;
+        }
+
+        .ferramentas button:hover {
+
+            background: white;
+
+            color: var(--azul);
+        }
+
+
+        /* =====================================================
+           CONTEÚDO
+        ===================================================== */
+
+        main {
+
+            max-width: 1200px;
+
+            margin: auto;
+
+            padding: 50px 20px;
+        }
+
+        section {
+
+            margin-bottom: 80px;
+
+            scroll-margin-top: 100px;
+        }
+
+        h2 {
+
+            color: var(--verde-escuro);
+
+            font-size: 2.3rem;
+
+            margin-bottom: 20px;
+        }
+
+        h3 {
+
+            color: var(--azul);
+
+            margin-bottom: 10px;
+        }
+
+        .introducao {
+
+            max-width: 850px;
+
+            font-size: 1.1rem;
+
+            color: var(--cinza);
+
+            margin-bottom: 30px;
+        }
+
+
+        /* =====================================================
+           HERO
+        ===================================================== */
+
+        .hero {
+
+            background:
+
+                linear-gradient(
+                    135deg,
+                    #006b2e,
+                    #009c3b
+                );
+
+            color: white;
+
+            border-radius: 20px;
+
+            padding:
+                clamp(30px, 6vw, 70px);
+
+            box-shadow: var(--sombra);
+
+            margin-bottom: 60px;
+        }
+
+        .hero h2 {
+
+            color: white;
+
+            font-size:
+                clamp(2rem, 5vw, 3.5rem);
+        }
+
+        .hero p {
+
+            max-width: 750px;
+
+            font-size: 1.15rem;
+        }
+
+
+        /* =====================================================
+           CARDS
+        ===================================================== */
+
+        .cards {
+
+            display: grid;
+
+            grid-template-columns:
+                repeat(
+                    auto-fit,
+                    minmax(230px, 1fr)
+                );
+
+            gap: 20px;
+        }
+
+        .card {
+
+            background: var(--card);
+
+            padding: 25px;
+
+            border-radius: 14px;
+
+            border-top:
+                5px solid var(--verde);
+
+            box-shadow: var(--sombra);
+
+            transition:
+                transform 0.2s;
+        }
+
+        .card:hover {
+
+            transform:
+                translateY(-5px);
+        }
+
+        .card .ano {
+
+            font-size: 2rem;
+
+            font-weight: bold;
+
+            color: var(--verde);
+        }
+
+
+        /* =====================================================
+           LINHA DO TEMPO
+        ===================================================== */
+
+        .timeline {
+
+            position: relative;
+
+            max-width: 1000px;
+
+            margin: auto;
+        }
+
+        .timeline::before {
+
+            content: "";
+
+            position: absolute;
+
+            left: 30px;
+
+            top: 0;
+
+            bottom: 0;
+
+            width: 4px;
+
+            background:
+                var(--verde);
+        }
+
+        .evento {
+
+            position: relative;
+
+            margin-bottom: 35px;
+
+            padding-left: 75px;
+        }
+
+        .evento::before {
+
+            content: "";
+
+            position: absolute;
+
+            left: 18px;
+
+            top: 5px;
+
+            width: 28px;
+
+            height: 28px;
+
+            background:
+                var(--amarelo);
+
+            border:
+                5px solid var(--verde);
+
+            border-radius: 50%;
+        }
+
+        .evento-conteudo {
+
+            background: var(--card);
+
+            padding: 25px;
+
+            border-radius: 12px;
+
+            box-shadow: var(--sombra);
+        }
+
+        .evento-ano {
+
+            color: var(--verde-escuro);
+
+            font-size: 1.6rem;
+
+            font-weight: bold;
+        }
+
+
+        /* =====================================================
+           TABELA DE CAMPEÕES
+        ===================================================== */
+
+        .tabela-container {
+
+            overflow-x: auto;
+
+            background: var(--card);
+
+            border-radius: 12px;
+
+            box-shadow: var(--sombra);
+        }
+
+        table {
+
+            width: 100%;
+
+            border-collapse: collapse;
+
+            min-width: 700px;
+        }
+
+        caption {
+
+            text-align: left;
+
+            padding: 20px;
+
+            font-weight: bold;
+
+            font-size: 1.1rem;
+        }
+
+        th {
+
+            background:
+                var(--azul);
+
+            color: white;
+
+            padding: 14px;
+
+            text-align: left;
+        }
+
+        td {
+
+            padding: 13px;
+
+            border-bottom:
+                1px solid var(--borda);
+        }
+
+        tr:nth-child(even) {
+
+            background:
+                rgba(0, 156, 59, 0.05);
+        }
+
+
+        /* =====================================================
+           BRASIL
+        ===================================================== */
+
+        .brasil {
+
+            background:
+
+                linear-gradient(
+                    135deg,
+                    #009c3b,
+                    #006b2e
+                );
+
+            color: white;
+
+            border-radius: 20px;
+
+            padding: 40px;
+
+            box-shadow: var(--sombra);
+        }
+
+        .brasil h2,
+        .brasil h3 {
+
+            color: white;
+        }
+
+        .titulos-brasil {
+
+            display: grid;
+
+            grid-template-columns:
+                repeat(
+                    auto-fit,
+                    minmax(120px, 1fr)
+                );
+
+            gap: 15px;
+
+            margin-top: 30px;
+        }
+
+        .titulo-brasil {
+
+            background:
+                rgba(255,255,255,0.15);
+
+            padding: 20px;
+
+            text-align: center;
+
+            border-radius: 10px;
+        }
+
+        .titulo-brasil strong {
+
+            display: block;
+
+            color: var(--amarelo);
+
+            font-size: 1.8rem;
+        }
+
+
+        /* =====================================================
+           GRANDES JOGADORES
+        ===================================================== */
+
+        .jogadores {
+
+            display: grid;
+
+            grid-template-columns:
+                repeat(
+                    auto-fit,
+                    minmax(220px, 1fr)
+                );
+
+            gap: 20px;
+        }
+
+        .jogador {
+
+            background: var(--card);
+
+            padding: 25px;
+
+            border-radius: 14px;
+
+            box-shadow: var(--sombra);
+
+            text-align: center;
+        }
+
+        .jogador-icon {
+
+            font-size: 3rem;
+
+            margin-bottom: 10px;
+        }
+
+
+        /* =====================================================
+           CURIOSIDADES
+        ===================================================== */
+
+        .curiosidades {
+
+            display: grid;
+
+            grid-template-columns:
+                repeat(
+                    auto-fit,
+                    minmax(250px, 1fr)
+                );
+
+            gap: 20px;
+        }
+
+        .curiosidade {
+
+            background: var(--card);
+
+            border-left:
+                6px solid var(--amarelo);
+
+            padding: 20px;
+
+            border-radius: 10px;
+
+            box-shadow: var(--sombra);
+        }
+
+
+        /* =====================================================
+           DESTAQUE 2026
+        ===================================================== */
+
+        .copa-2026 {
+
+            background:
+                linear-gradient(
+                    135deg,
+                    #002776,
+                    #174ea6
+                );
+
+            color: white;
+
+            padding: 40px;
+
+            border-radius: 20px;
+
+            box-shadow: var(--sombra);
+        }
+
+        .copa-2026 h2 {
+
+            color: white;
+        }
+
+
+        /* =====================================================
+           RODAPÉ
+        ===================================================== */
+
+        footer {
+
+            background: #111827;
+
+            color: white;
+
+            padding: 50px 20px;
+
+            text-align: center;
+        }
+
+        footer h2 {
+
+            color: var(--amarelo);
+        }
+
+        footer p {
+
+            max-width: 700px;
+
+            margin: 10px auto;
+        }
+
+
+        /* =====================================================
+           BOTÃO VOLTAR AO TOPO
+        ===================================================== */
+
+        #topo {
+
+            position: fixed;
+
+            right: 20px;
+
+            bottom: 20px;
+
+            width: 52px;
+
+            height: 52px;
+
+            border-radius: 50%;
+
+            border: none;
+
+            background:
+                var(--amarelo);
+
+            color: #111;
+
+            font-size: 1.5rem;
+
+            font-weight: bold;
+
+            cursor: pointer;
+
+            display: none;
+
+            box-shadow:
+                0 4px 15px
+                rgba(0,0,0,0.3);
+
+            z-index: 999;
+        }
+
+
+        /* =====================================================
+           MODO ESCURO
+        ===================================================== */
+
+        body.escuro {
+
+            --fundo: #101418;
+
+            --texto: #f5f5f5;
+
+            --card: #1b2229;
+
+            --cinza: #d2d7dc;
+
+            --borda: #39434d;
+
+            background: #101418;
+
+            color: #f5f5f5;
+        }
+
+        body.escuro h2 {
+
+            color: #65d98c;
+        }
+
+        body.escuro h3 {
+
+            color: #8bb8ff;
+        }
+
+
+        /* =====================================================
+           TEMA VERMELHO
+        ===================================================== */
+
+        body.vermelho {
+
+            --verde: #c62828;
+
+            --verde-escuro: #8e0000;
+
+            --azul: #5d0010;
+        }
+
+
+        /* =====================================================
+           TEMA ROXO
+        ===================================================== */
+
+        body.roxo {
+
+            --verde: #7b1fa2;
+
+            --verde-escuro: #4a148c;
+
+            --azul: #311b92;
+        }
+
+
+        /* =====================================================
+           RESPONSIVIDADE
+        ===================================================== */
+
+        @media (max-width: 700px) {
+
+            .menu {
+
+                flex-direction: column;
+
+                text-align: center;
+            }
+
+            .menu a {
+
+                padding: 10px;
+            }
+
+            .timeline::before {
+
+                left: 15px;
+            }
+
+            .evento {
+
+                padding-left: 50px;
+            }
+
+            .evento::before {
+
+                left: 3px;
+            }
+
+            .brasil {
+
+                padding: 25px;
+            }
+
+            table {
+
+                font-size: 0.9rem;
+            }
+        }
+
+
+        /* =====================================================
+           REDUZIR MOVIMENTO
+        ===================================================== */
+
+        @media (prefers-reduced-motion: reduce) {
+
+            html {
+                scroll-behavior: auto;
+            }
+
+            * {
+                transition: none !important;
+            }
+        }
+
+    </style>
+</head>
+
+
+<body>
+
+    <!-- ACESSIBILIDADE -->
+
+    <a
+        href="#conteudo"
+        class="pular-conteudo"
+    >
+        Pular para o conteúdo
+    </a>
+
+
+    <!-- CABEÇALHO -->
+
+    <header>
+
+        <h1>
+            🏆 História da Copa do Mundo
+        </h1>
+
+        <p>
+            Uma viagem pela história do maior torneio
+            de futebol entre seleções, desde 1930 até
+            a Copa do Mundo de 2026.
+        </p>
+
+    </header>
+
+
+    <!-- NAVEGAÇÃO -->
+
+    <nav aria-label="Navegação principal">
+
+        <div class="menu">
+
+            <a href="#inicio">
+                Início
+            </a>
+
+            <a href="#historia">
+                História
+            </a>
+
+            <a href="#edicoes">
+                Edições
+            </a>
+
+            <a href="#campeoes">
+                Campeões
+            </a>
+
+            <a href="#brasil">
+                Brasil
+            </a>
+
+            <a href="#jogadores">
+                Jogadores
+            </a>
+
+            <a href="#curiosidades">
+                Curiosidades
+            </a>
+
+        </div>
+
+
+        <!-- FERRAMENTAS -->
+
+        <div
+            class="ferramentas"
+            aria-label="Ferramentas de acessibilidade"
+        >
+
+            <button
+                id="modoBtn"
+                type="button"
+            >
+                🌙 Modo escuro
+            </button>
+
+            <button
+                id="aumentar"
+                type="button"
+            >
+                A+ Aumentar texto
+            </button>
+
+            <button
+                id="diminuir"
+                type="button"
+            >
+                A− Diminuir texto
+            </button>
+
+            <button
+                id="cores"
+                type="button"
+            >
+                🎨 Mudar cores
+            </button>
+
+        </div>
+
+    </nav>
+
+
+    <!-- CONTEÚDO -->
+
+    <main id="conteudo">
+
+
+        <!-- INÍCIO -->
+
+        <section
+            id="inicio"
+            class="hero"
+        >
+
+            <h2>
+                A maior história do futebol
+            </h2>
+
+            <p>
+                A Copa do Mundo da FIFA é uma competição
+                internacional de futebol disputada por
+                seleções nacionais. A primeira edição
+                aconteceu no Uruguai, em 1930.
+            </p>
+
+            <br>
+
+            <p>
+                Desde então, o torneio passou por guerras,
+                mudanças de formato, novos continentes,
+                grandes craques e momentos que ficaram
+                marcados para sempre na história do esporte.
+            </p>
+
+        </section>
+
+
+        <!-- HISTÓRIA -->
+
+        <section id="historia">
+
+            <h2>
+                📖 Como surgiu a Copa do Mundo?
+            </h2>
+
+            <p class="introducao">
+
+                Antes da criação da Copa do Mundo, as
+                principais competições internacionais de
+                futebol entre seleções aconteciam em
+                outros torneios, incluindo os Jogos Olímpicos.
+
+                Com o crescimento do futebol internacional,
+                a FIFA decidiu criar uma competição mundial
+                própria.
+
+            </p>
+
+            <div class="cards">
+
+                <article class="card">
+
+                    <div class="ano">
+                        1904
+                    </div>
+
+                    <h3>
+                        Fundação da FIFA
+                    </h3>
+
+                    <p>
+                        A FIFA foi fundada em Paris e passou
+                        a organizar e desenvolver o futebol
+                        internacional.
+                    </p>
+
+                </article>
+
+
+                <article class="card">
+
+                    <div class="ano">
+                        1928
+                    </div>
+
+                    <h3>
+                        Decisão de criar o Mundial
+                    </h3>
+
+                    <p>
+                        A ideia de organizar um campeonato
+                        mundial independente dos Jogos
+                        Olímpicos ganhou força.
+                    </p>
+
+                </article>
+
+
+                <article class="card">
+
+                    <div class="ano">
+                        1930
+                    </div>
+
+                    <h3>
+                        Primeira Copa
+                    </h3>
+
+                    <p>
+                        O Uruguai recebeu a primeira edição
+                        da Copa do Mundo e tornou-se o
+                        primeiro campeão.
+                    </p>
+
+                </article>
+
+            </div>
+
+        </section>
+
+
+        <!-- LINHA DO TEMPO -->
+
+        <section id="edicoes">
+
+            <h2>
+                🕰️ Linha do tempo da Copa
+            </h2>
+
+            <p class="introducao">
+                Veja alguns dos momentos mais importantes
+                da história do torneio.
+            </p>
+
+
+            <div class="timeline">
+
+
+                <article class="evento">
+
+                    <div class="evento-conteudo">
+
+                        <div class="evento-ano">
+                            1930 — Uruguai
+                        </div>
+
+                        <p>
+                            A primeira Copa do Mundo foi
+                            realizada no Uruguai. Os donos da
+                            casa venceram a Argentina na final
+                            e conquistaram o primeiro título.
+                        </p>
+
+                    </div>
+
+                </article>
+
+
+                <article class="evento">
+
+                    <div class="evento-conteudo">
+
+                        <div class="evento-ano">
+                            1934 — Itália
+                        </div>
+
+                        <p>
+                            A Itália conquistou o torneio
+                            jogando em casa e tornou-se a
+                            primeira seleção a defender o
+                            título com sucesso em 1938.
+                        </p>
+
+                    </div>
+
+                </article>
+
+
+                <article class="evento">
+
+                    <div class="evento-conteudo">
+
+                        <div class="evento-ano">
+                            1938 — França
+                        </div>
+
+                        <p>
+                            A Itália conquistou seu segundo
+                            título consecutivo.
+                        </p>
+
+                    </div>
+
+                </article>
+
+
+                <article class="evento">
+
+                    <div class="evento-conteudo">
+
+                        <div class="evento-ano">
+                            1942 e 1946
+                        </div>
+
+                        <p>
+                            As edições previstas para esses
+                            anos não foram realizadas devido
+                            à Segunda Guerra Mundial.
+                        </p>
+
+                    </div>
+
+                </article>
+
+
+                <article class="evento">
+
+                    <div class="evento-conteudo">
+
+                        <div class="evento-ano">
+                            1950 — Brasil
+                        </div>
+
+                        <p>
+                            O Brasil sediou o torneio. A
+                            decisão no Maracanã ficou marcada
+                            pela vitória do Uruguai sobre o
+                            Brasil na partida decisiva.
+                        </p>
+
+                    </div>
+
+                </article>
+
+
+                <article class="evento">
+
+                    <div class="evento-conteudo">
+
+                        <div class="evento-ano">
+                            1958 — Suécia
+                        </div>
+
+                        <p>
+                            O Brasil conquistou seu primeiro
+                            título mundial. Um jovem Pelé,
+                            com apenas 17 anos, tornou-se uma
+                            das grandes estrelas da competição.
+                        </p>
+
+                    </div>
+
+                </article>
+
+
+                <article class="evento">
+
+                    <div class="evento-conteudo">
+
+                        <div class="evento-ano">
+                            1962 — Chile
+                        </div>
+
+                        <p>
+                            O Brasil conquistou o bicampeonato.
+                            Pelé sofreu uma lesão durante a
+                            competição, mas Garrincha teve
+                            atuação decisiva.
+                        </p>
+
+                    </div>
+
+                </article>
+
+
+                <article class="evento">
+
+                    <div class="evento-conteudo">
+
+                        <div class="evento-ano">
+                            1970 — México
+                        </div>
+
+                        <p>
+                            A Seleção Brasileira conquistou
+                            seu terceiro título e ficou com a
+                            Taça Jules Rimet de forma definitiva.
+                        </p>
+
+                    </div>
+
+                </article>
+
+
+                <article class="evento">
+
+                    <div class="evento-conteudo">
+
+                        <div class="evento-ano">
+                            1986 — México
+                        </div>
+
+                        <p>
+                            Diego Maradona liderou a Argentina
+                            ao título e protagonizou alguns
+                            dos momentos mais famosos da história
+                            da competição.
+                        </p>
+
+                    </div>
+
+                </article>
+
+
+                <article class="evento">
+
+                    <div class="evento-conteudo">
+
+                        <div class="evento-ano">
+                            1994 — Estados Unidos
+                        </div>
+
+                        <p>
+                            O Brasil conquistou seu quarto
+                            título mundial ao vencer a Itália
+                            nos pênaltis.
+                        </p>
+
+                    </div>
+
+                </article>
+
+
+                <article class="evento">
+
+                    <div class="evento-conteudo">
+
+                        <div class="evento-ano">
+                            2002 — Coreia do Sul e Japão
+                        </div>
+
+                        <p>
+                            O Brasil conquistou o pentacampeonato,
+                            com Ronaldo como um dos grandes
+                            protagonistas da campanha.
+                        </p>
+
+                    </div>
+
+                </article>
+
+
+                <article class="evento">
+
+                    <div class="evento-conteudo">
+
+                        <div class="evento-ano">
+                            2010 — África do Sul
+                        </div>
+
+                        <p>
+                            A Espanha conquistou seu primeiro
+                            título mundial ao vencer a Holanda
+                            na final.
+                        </p>
+
+                    </div>
+
+                </article>
+
+
+                <article class="evento">
+
+                    <div class="evento-conteudo">
+
+                        <div class="evento-ano">
+                            2014 — Brasil
+                        </div>
+
+                        <p>
+                            A Alemanha conquistou o título no
+                            Brasil. Na semifinal, venceu o país
+                            anfitrião por 7 a 1.
+                        </p>
+
+                    </div>
+
+                </article>
+
+
+                <article class="evento">
+
+                    <div class="evento-conteudo">
+
+                        <div class="evento-ano">
+                            2018 — Rússia
+                        </div>
+
+                        <p>
+                            A França conquistou seu segundo
+                            título mundial ao vencer a Croácia
+                            na final.
+                        </p>
+
+                    </div>
+
+                </article>
+
+
+                <article class="evento">
+
+                    <div class="evento-conteudo">
+
+                        <div class="evento-ano">
+                            2022 — Catar
+                        </div>
+
+                        <p>
+                            A Argentina conquistou o tricampeonato
+                            em uma final histórica contra a França.
+                            Lionel Messi levantou sua primeira
+                            Copa do Mundo.
+                        </p>
+
+                    </div>
+
+                </article>
+
+
+                <article class="evento">
+
+                    <div class="evento-conteudo">
+
+                        <div class="evento-ano">
+                            2026 — Canadá, México e Estados Unidos
+                        </div>
+
+                        <p>
+                            A Copa de 2026 passou a contar com
+                            48 seleções. A Espanha conquistou
+                            seu segundo título ao vencer a
+                            Argentina por 1 a 0 na prorrogação.
+                        </p>
+
+                    </div>
+
+                </article>
+
+            </div>
+
+        </section>
+
+
+        <!-- CAMPEÕES -->
+
+        <section id="campeoes">
+
+            <h2>
+                🏆 Todas as edições e campeões
+            </h2>
+
+            <p class="introducao">
+                A lista abaixo reúne as edições realizadas
+                da Copa do Mundo masculina e seus respectivos
+                campeões.
+            </p>
+
+
+            <div class="tabela-container">
+
+                <table>
+
+                    <caption>
+                        Campeões da Copa do Mundo — 1930 a 2026
+                    </caption>
+
+                    <thead>
+
+                        <tr>
+
+                            <th scope="col">
+                                Ano
+                            </th>
+
+                            <th scope="col">
+                                Sede
+                            </th>
+
+                            <th scope="col">
+                                Campeão
+                            </th>
+
+                            <th scope="col">
+                                Vice-campeão
+                            </th>
+
+                        </tr>
+
+                    </thead>
+
+
+                    <tbody>
+
+                        <tr>
+                            <th scope="row">1930</th>
+                            <td>Uruguai</td>
+                            <td>🇺🇾 Uruguai</td>
+                            <td>Argentina</td>
+                        </tr>
+
+                        <tr>
+                            <th scope="row">1934</th>
+                            <td>Itália</td>
+                            <td>🇮🇹 Itália</td>
+                            <td>Tchecoslováquia</td>
+                        </tr>
+
+                        <tr>
+                            <th scope="row">1938</th>
+                            <td>França</td>
+                            <td>🇮🇹 Itália</td>
+                            <td>Hungria</td>
+                        </tr>
+
+                        <tr>
+                            <th scope="row">1950</th>
+                            <td>Brasil</td>
+                            <td>🇺🇾 Uruguai</td>
+                            <td>Brasil</td>
+                        </tr>
+
+                        <tr>
+                            <th scope="row">1954</th>
+                            <td>Suíça</td>
+                            <td>🇩🇪 Alemanha Ocidental</td>
+                            <td>Hungria</td>
+                        </tr>
+
+                        <tr>
+                            <th scope="row">1958</th>
+                            <td>Suécia</td>
+                            <td>🇧🇷 Brasil</td>
+                            <td>Suécia</td>
+                        </tr>
+
+                        <tr>
+                            <th scope="row">1962</th>
+                            <td>Chile</td>
+                            <td>🇧🇷 Brasil</td>
+                            <td>Tchecoslováquia</td>
+                        </tr>
+
+                        <tr>
+                            <th scope="row">1966</th>
+                            <td>Inglaterra</td>
+                            <td>🏴 Inglaterra</td>
+                            <td>Alemanha Ocidental</td>
+                        </tr>
+
+                        <tr>
+                            <th scope="row">1970</th>
+                            <td>México</td>
+                            <td>🇧🇷 Brasil</td>
+                            <td>Itália</td>
+                        </tr>
+
+                        <tr>
+                            <th scope="row">1974</th>
+                            <td>Alemanha Ocidental</td>
+                            <td>🇩🇪 Alemanha Ocidental</td>
+                            <td>Holanda</td>
+                        </tr>
+
+                        <tr>
+                            <th scope="row">1978</th>
+                            <td>Argentina</td>
+                            <td>🇦🇷 Argentina</td>
+                            <td>Holanda</td>
+                        </tr>
+
+                        <tr>
+                            <th scope="row">1982</th>
+                            <td>Espanha</td>
+                            <td>🇮🇹 Itália</td>
+                            <td>Alemanha Ocidental</td>
+                        </tr>
+
+                        <tr>
+                            <th scope="row">1986</th>
+                            <td>México</td>
+                            <td>🇦🇷 Argentina</td>
+                            <td>Alemanha Ocidental</td>
+                        </tr>
+
+                        <tr>
+                            <th scope="row">1990</th>
+                            <td>Itália</td>
+                            <td>🇩🇪 Alemanha Ocidental</td>
+                            <td>Argentina</td>
+                        </tr>
+
+                        <tr>
+                            <th scope="row">1994</th>
+                            <td>Estados Unidos</td>
+                            <td>🇧🇷 Brasil</td>
+                            <td>Itália</td>
+                        </tr>
+
+                        <tr>
+                            <th scope="row">1998</th>
+                            <td>França</td>
+                            <td>🇫🇷 França</td>
+                            <td>Brasil</td>
+                        </tr>
+
+                        <tr>
+                            <th scope="row">2002</th>
+                            <td>Coreia do Sul / Japão</td>
+                            <td>🇧🇷 Brasil</td>
+                            <td>Alemanha</td>
+                        </tr>
+
+                        <tr>
+                            <th scope="row">2006</th>
+                            <td>Alemanha</td>
+                            <td>🇮🇹 Itália</td>
+                            <td>França</td>
+                        </tr>
+
+                        <tr>
+                            <th scope="row">2010</th>
+                            <td>África do Sul</td>
+                            <td>🇪🇸 Espanha</td>
+                            <td>Holanda</td>
+                        </tr>
+
+                        <tr>
+                            <th scope="row">2014</th>
+                            <td>Brasil</td>
+                            <td>🇩🇪 Alemanha</td>
+                            <td>Argentina</td>
+                        </tr>
+
+                        <tr>
+                            <th scope="row">2018</th>
+                            <td>Rússia</td>
+                            <td>🇫🇷 França</td>
+                            <td>Croácia</td>
+                        </tr>
+
+                        <tr>
+                            <th scope="row">2022</th>
+                            <td>Catar</td>
+                            <td>🇦🇷 Argentina</td>
+                            <td>França</td>
+                        </tr>
+
+                        <tr>
+                            <th scope="row">2026</th>
+                            <td>Canadá / México / EUA</td>
+                            <td>🇪🇸 Espanha</td>
+                            <td>Argentina</td>
+                        </tr>
+
+                    </tbody>
+
+                </table>
+
+            </div>
+
+        </section>
+
+
+        <!-- BRASIL -->
+
+        <section id="brasil">
+
+            <div class="brasil">
+
+                <h2>
+                    🇧🇷 O Brasil na Copa do Mundo
+                </h2>
+
+                <p>
+                    O Brasil é a seleção mais vencedora da
+                    história da Copa do Mundo. A Seleção
+                    conquistou cinco títulos e participou
+                    de todas as edições do torneio até 2026.
+                </p>
+
+                <div class="titulos-brasil">
+
+                    <div class="titulo-brasil">
+                        <strong>1958</strong>
+                        Suécia
+                    </div>
+
+                    <div class="titulo-brasil">
+                        <strong>1962</strong>
+                        Chile
+                    </div>
+
+                    <div class="titulo-brasil">
+                        <strong>1970</strong>
+                        México
+                    </div>
+
+                    <div class="titulo-brasil">
+                        <strong>1994</strong>
+                        Estados Unidos
+                    </div>
+
+                    <div class="titulo-brasil">
+                        <strong>2002</strong>
+                        Coreia do Sul / Japão
+                    </div>
+
+                </div>
+
+            </div>
+
+        </section>
+
+
+        <!-- JOGADORES -->
+
+        <section id="jogadores">
+
+            <h2>
+                ⭐ Grandes jogadores da história
+            </h2>
+
+            <p class="introducao">
+                A Copa do Mundo foi palco para algumas
+                das maiores lendas da história do futebol.
+            </p>
+
+
+            <div class="jogadores">
+
+
+                <article class="jogador">
+
+                    <div class="jogador-icon">
+                        👑
+                    </div>
+
+                    <h3>
+                        Pelé
+                    </h3>
+
+                    <p>
+                        Único jogador da história a conquistar
+                        três Copas do Mundo como jogador:
+                        1958, 1962 e 1970.
+                    </p>
+
+                </article>
+
+
+                <article class="jogador">
+
+                    <div class="jogador-icon">
+                        ⭐
+                    </div>
+
+                    <h3>
+                        Diego Maradona
+                    </h3>
+
+                    <p>
+                        Grande protagonista da Argentina
+                        campeã em 1986.
+                    </p>
+
+                </article>
+
+
+                <article class="jogador">
+
+                    <div class="jogador-icon">
+                        ⚽
+                    </div>
+
+                    <h3>
+                        Ronaldo
+                    </h3>
+
+                    <p>
+                        Um dos maiores atacantes da história.
+                        Foi campeão com o Brasil em 2002.
+                    </p>
+
+                </article>
+
+
+                <article class="jogador">
+
+                    <div class="jogador-icon">
+                        🏆
+                    </div>
+
+                    <h3>
+                        Lionel Messi
+                    </h3>
+
+                    <p>
+                        Liderou a Argentina ao título de
+                        2022 e voltou a disputar a final
+                        em 2026.
+                    </p>
+
+                </article>
+
+
+                <article class="jogador">
+
+                    <div class="jogador-icon">
+                        🇫🇷
+                    </div>
+
+                    <h3>
+                        Kylian Mbappé
+                    </h3>
+
+                    <p>
+                        Campeão em 2018 e protagonista das
+                        Copas de 2022 e 2026.
+                    </p>
+
+                </article>
+
+
+                <article class="jogador">
+
+                    <div class="jogador-icon">
+                        🇧🇷
+                    </div>
+
+                    <h3>
+                        Garrincha
+                    </h3>
+
+                    <p>
+                        Uma das maiores estrelas do Brasil
+                        nos títulos de 1958 e 1962.
+                    </p>
+
+                </article>
+
+            </div>
+
+        </section>
+
+
+        <!-- COPA 2026 -->
+
+        <section>
+
+            <div class="copa-2026">
+
+                <h2>
+                    🌎 Copa do Mundo de 2026
+                </h2>
+
+                <p>
+                    A edição de 2026 foi histórica por ser
+                    disputada em Canadá, México e Estados
+                    Unidos e por contar pela primeira vez
+                    com 48 seleções.
+                </p>
+
+                <br>
+
+                <p>
+                    A Espanha conquistou seu segundo título
+                    mundial ao derrotar a Argentina por
+                    1 a 0 na prorrogação da final.
+                </p>
+
+            </div>
+
+        </section>
+
+
+        <!-- CURIOSIDADES -->
+
+        <section id="curiosidades">
+
+            <h2>
+                💡 Curiosidades
+            </h2>
+
+
+            <div class="curiosidades">
+
+
+                <article class="curiosidade">
+
+                    <h3>
+                        Cinco títulos
+                    </h3>
+
+                    <p>
+                        O Brasil é o maior campeão da Copa
+                        do Mundo, com cinco títulos.
+                    </p>
+
+                </article>
+
+
+                <article class="curiosidade">
+
+                    <h3>
+                        Primeiro Mundial
+                    </h3>
+
+                    <p>
+                        A primeira Copa foi realizada em
+                        1930, no Uruguai.
+                    </p>
+
+                </article>
+
+
+                <article class="curiosidade">
+
+                    <h3>
+                        Guerras
+                    </h3>
+
+                    <p>
+                        As Copas previstas para 1942 e 1946
+                        não aconteceram por causa da Segunda
+                        Guerra Mundial.
+                    </p>
+
+                </article>
+
+
+                <article class="curiosidade">
+
+                    <h3>
+                        Pelé
+                    </h3>
+
+                    <p>
+                        Pelé é o único jogador a ter
+                        conquistado três Copas do Mundo.
+                    </p>
+
+                </article>
+
+
+                <article class="curiosidade">
+
+                    <h3>
+                        2026
+                    </h3>
+
+                    <p>
+                        A Copa de 2026 foi a primeira com
+                        48 seleções participantes.
+                    </p>
+
+                </article>
+
+
+                <article class="curiosidade">
+
+                    <h3>
+                        Espanha
+                    </h3>
+
+                    <p>
+                        A Espanha conquistou seu segundo
+                        título mundial em 2026.
+                    </p>
+
+                </article>
+
+            </div>
+
+        </section>
+
+    </main>
+
+
+    <!-- RODAPÉ -->
+
+    <footer>
+
+        <h2>
+            ⚽ História da Copa do Mundo
+        </h2>
+
+        <p>
+            Projeto educativo desenvolvido em HTML e CSS
+            com recursos de acessibilidade.
+        </p>
+
+        <p>
+            Dados históricos baseados em informações
+            oficiais da FIFA.
+        </p>
+
+    </footer>
+
+
+    <!-- BOTÃO TOPO -->
+
+    <button
+        id="topo"
+        type="button"
+        aria-label="Voltar para o topo"
+    >
+        ↑
+    </button>
+
+
+    <!-- JAVASCRIPT -->
+
+    <script>
+
+        /* =====================================================
+           MODO ESCURO
+        ===================================================== */
+
+        const modoBtn =
+            document.getElementById("modoBtn");
+
+        modoBtn.addEventListener(
+            "click",
+            function () {
+
+                document.body.classList.toggle(
+                    "escuro"
+                );
+
+                const escuro =
+                    document.body.classList.contains(
+                        "escuro"
+                    );
+
+                if (escuro) {
+
+                    modoBtn.textContent =
+                        "☀️ Modo claro";
+
+                    localStorage.setItem(
+                        "tema",
+                        "escuro"
+                    );
+
+                } else {
+
+                    modoBtn.textContent =
+                        "🌙 Modo escuro";
+
+                    localStorage.setItem(
+                        "tema",
+                        "claro"
+                    );
+                }
+
+            }
+        );
+
+
+        /* =====================================================
+           RECUPERAR TEMA
+        ===================================================== */
+
+        const temaSalvo =
+            localStorage.getItem("tema");
+
+        if (temaSalvo === "escuro") {
+
+            document.body.classList.add(
+                "escuro"
+            );
+
+            modoBtn.textContent =
+                "☀️ Modo claro";
+        }
+
+
+        /* =====================================================
+           TAMANHO DA FONTE
+        ===================================================== */
+
+        let tamanhoFonte = 100;
+
+
+        document
+            .getElementById("aumentar")
+            .addEventListener(
+                "click",
+                function () {
+
+                    if (tamanhoFonte < 150) {
+
+                        tamanhoFonte += 10;
+
+                        document.documentElement.style
+                            .fontSize =
+                            tamanhoFonte + "%";
+                    }
+
+                }
+            );
+
+
+        document
+            .getElementById("diminuir")
+            .addEventListener(
+                "click",
+                function () {
+
+                    if (tamanhoFonte > 80) {
+
+                        tamanhoFonte -= 10;
+
+                        document.documentElement.style
+                            .fontSize =
+                            tamanhoFonte + "%";
+                    }
+
+                }
+            );
+
+
+        /* =====================================================
+           MUDAR CORES
+        ===================================================== */
+
+        const coresBtn =
+            document.getElementById("cores");
+
+        let corAtual = 0;
+
+
+        coresBtn.addEventListener(
+            "click",
+            function () {
+
+                document.body.classList.remove(
+                    "vermelho",
+                    "roxo"
+                );
+
+
+                corAtual++;
+
+
+                if (corAtual === 1) {
+
+                    document.body.classList.add(
+                        "vermelho"
+                    );
+
+                    coresBtn.textContent =
+                        "🎨 Tema roxo";
+
+                }
+
+
+                else if (corAtual === 2) {
+
+                    document.body.classList.add(
+                        "roxo"
+                    );
+
+                    coresBtn.textContent =
+                        "🎨 Cores originais";
+
+                }
+
+
+                else {
+
+                    corAtual = 0;
+
+                    coresBtn.textContent =
+                        "🎨 Mudar cores";
+                }
+
+            }
+        );
+
+
+        /* =====================================================
+           BOTÃO VOLTAR AO TOPO
+        ===================================================== */
+
+        const topo =
+            document.getElementById("topo");
+
+
+        window.addEventListener(
+            "scroll",
+            function () {
+
+                if (window.scrollY > 500) {
+
+                    topo.style.display =
+                        "block";
+
+                } else {
+
+                    topo.style.display =
+                        "none";
+                }
+
+            }
+        );
+
+
+        topo.addEventListener(
+            "click",
+            function () {
+
+                window.scrollTo({
+
+                    top: 0,
+
+                    behavior: "smooth"
+
+                });
+
+            }
+        );
+
+    </script>
+
+</body>
+
+</html>
